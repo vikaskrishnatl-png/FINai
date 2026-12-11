@@ -1,0 +1,61 @@
+date,type,category,description,amount
+2026-01-01,Income,Salary,Monthly salary from Acme Technologies,85000
+2026-01-02,Expense,Rent,Apartment rent,22000
+2026-01-03,Expense,Groceries,BigBasket monthly groceries,4650
+2026-01-06,Expense,Transport,Metro card recharge,1200
+2026-01-08,Expense,Dining,Weekend dinner at restaurant,1850
+2026-02-01,Income,Salary,Monthly salary from Acme Technologies,85000
+2026-02-02,Expense,Rent,Apartment rent,22000
+2026-02-04,Expense,Groceries,Supermarket groceries and vegetables,5200
+2026-02-08,Expense,Utilities,Electricity and water bill,2350
+2026-02-12,Expense,Shopping,Clothes from online store,3400
+2026-03-01,Income,Salary,Monthly salary from Acme Technologies,85000
+2026-03-02,Expense,Rent,Apartment rent,22000
+2026-03-04,Expense,Groceries,Monthly groceries at local market,4900
+2026-03-08,Expense,Transport,Petrol for scooter,1800
+2026-03-13,Expense,Healthcare,Pharmacy medicines,1250
+2026-04-01,Income,Salary,Monthly salary from Acme Technologies,88000
+2026-04-02,Expense,Rent,Apartment rent,22000
+2026-04-04,Expense,Groceries,BigBasket groceries,5350
+2026-04-09,Expense,Subscriptions,Netflix and music subscription,799
+2026-04-15,Expense,Dining,Food delivery order,2150
+2026-05-01,Income,Salary,Monthly salary from Acme Technologies,88000
+2026-05-03,Income,Freelance,Website design freelance payment,12000
+2026-05-04,Expense,Rent,Apartment rent,22000
+2026-05-06,Expense,Groceries,Weekly groceries and household supplies,5700
+2026-05-10,Expense,Education,Online Python course fee,2999
+2026-06-01,Income,Salary,Monthly salary from Acme Technologies,88000
+2026-06-02,Expense,Rent,Apartment rent,22000
+2026-06-05,Expense,Groceries,Monthly supermarket shopping,5100
+2026-06-08,Expense,Utilities,Internet and electricity bills,2800
+2026-06-14,Expense,Travel,Train ticket for family visit,4200
+2026-07-01,Income,Salary,Monthly salary from Acme Technologies,90000
+2026-07-02,Expense,Rent,Apartment rent,22500
+2026-07-05,Expense,Groceries,Vegetables and grocery store,5600
+2026-07-08,Expense,Transport,Uber rides and metro recharge,1950
+2026-07-13,Expense,Dining,Restaurant lunch with friends,2400
+2026-08-01,Income,Salary,Monthly salary from Acme Technologies,90000
+2026-08-02,Expense,Rent,Apartment rent,22500
+2026-08-04,Expense,Groceries,BigBasket monthly groceries,5400
+2026-08-08,Expense,Shopping,Headphones from electronics store,4800
+2026-08-12,Expense,Healthcare,Doctor consultation and pharmacy,1800
+2026-09-01,Income,Salary,Monthly salary from Acme Technologies,90000
+2026-09-02,Expense,Rent,Apartment rent,22500
+2026-09-05,Expense,Groceries,Monthly grocery shopping,5900
+2026-09-08,Expense,Utilities,Phone and electricity bills,3200
+2026-09-14,Expense,Subscriptions,Streaming subscription renewal,799
+2026-10-01,Income,Salary,Monthly salary from Acme Technologies,92000
+2026-10-02,Expense,Rent,Apartment rent,23000
+2026-10-05,Expense,Groceries,Supermarket and household groceries,6100
+2026-10-09,Expense,Transport,Metro pass and cab rides,2250
+2026-10-16,Expense,Dining,Food delivery and cafe visit,2800
+2026-11-01,Income,Salary,Monthly salary from Acme Technologies,92000
+2026-11-02,Expense,Rent,Apartment rent,23000
+2026-11-04,Expense,Groceries,Monthly groceries at local market,6300
+2026-11-08,Expense,Utilities,Electricity water and internet bill,3450
+2026-11-13,Expense,Shopping,Diwali gifts and clothes,6200
+2026-12-01,Income,Salary,Monthly salary from Acme Technologies,92000
+2026-12-02,Expense,Rent,Apartment rent,23000
+2026-12-04,Expense,Groceries,Weekly groceries and fruits,2650
+2026-12-06,Expense,Transport,Metro recharge,900
+2026-12-09,Expense,Dining,Weekend lunch at restaurant,1750
